@@ -1,0 +1,11 @@
+User-Agent: *
+Allow: /
+
+User-Agent: GPTBot
+User-Agent: OAI-SearchBot
+User-Agent: ClaudeBot
+User-Agent: PerplexityBot
+User-Agent: Bingbot
+Allow: /
+
+Sitemap: https://piprates.co.uk/sitemap.xml
